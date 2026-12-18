@@ -1,0 +1,21 @@
+﻿digraph G {
+graph[fontname="Arial",label="Захват флага",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+n0[label="FlagCaptureService.Check",shape=oval];
+n1[label="Собрать флаги с числом врагов больше m",shape=box];
+n2[label="Есть захват?",shape=diamond];
+n3[label="Продолжить игру",shape=box];
+n4[label="Захвачены оба?",shape=diamond];
+n5[label="Ничья",shape=box];
+n6[label="Победа противника владельца",shape=box];
+n7[label="Записать причину",shape=box];
+n0->n1[label=""];
+n1->n2[label=""];
+n2->n3[label=" нет"];
+n2->n4[label=" да"];
+n4->n5[label=" да"];
+n4->n6[label=" нет"];
+n5->n7[label=""];
+n6->n7[label=""];
+}

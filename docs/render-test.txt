@@ -1,0 +1,4 @@
+{Width=1366, Height=768}   225 / 225
+{Width=1920, Height=1080}   225 / 225
+{Width=2560, Height=1440}   225 / 225
+60 Refresh(), ms = 443; CPU ms = 437,5; WorkingSet bytes = 68853760; logical CPUs = 8

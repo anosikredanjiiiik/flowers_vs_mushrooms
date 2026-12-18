@@ -1,0 +1,40 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlowersVsMushrooms.Core", "Core\FlowersVsMushrooms.Core.csproj", "{72F77755-AC43-4101-B832-323232323230}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlowersVsMushrooms.AI", "AI\FlowersVsMushrooms.AI.csproj", "{72F77755-AC43-4101-B832-323232323231}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlowersVsMushrooms.Persistence", "Persistence\FlowersVsMushrooms.Persistence.csproj", "{72F77755-AC43-4101-B832-323232323232}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlowersVsMushrooms.WinForms", "WinForms\FlowersVsMushrooms.WinForms.csproj", "{72F77755-AC43-4101-B832-323232323233}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlowersVsMushrooms.Tests", "Tests\FlowersVsMushrooms.Tests.csproj", "{72F77755-AC43-4101-B832-323232323234}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Release|Any CPU = Release|Any CPU
+  Debug|Any CPU = Debug|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {72F77755-AC43-4101-B832-323232323230}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323230}.Release|Any CPU.Build.0 = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323230}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323230}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323231}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323231}.Release|Any CPU.Build.0 = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323231}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323231}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323232}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323232}.Release|Any CPU.Build.0 = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323232}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323232}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323233}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323233}.Release|Any CPU.Build.0 = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323233}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323233}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323234}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323234}.Release|Any CPU.Build.0 = Release|Any CPU
+  {72F77755-AC43-4101-B832-323232323234}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {72F77755-AC43-4101-B832-323232323234}.Debug|Any CPU.Build.0 = Debug|Any CPU
+ EndGlobalSection
+EndGlobal

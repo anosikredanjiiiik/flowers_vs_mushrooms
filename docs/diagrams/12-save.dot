@@ -1,0 +1,19 @@
+﻿digraph G {
+graph[fontname="Arial",label="Запись данных",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+n0[label="Storage.Write",shape=oval];
+n1[label="Создать каталог",shape=box];
+n2[label="Сериализация в .tmp",shape=box];
+n3[label="Цель существует?",shape=diamond];
+n4[label="File.Replace",shape=box];
+n5[label="File.Move",shape=box];
+n6[label="Завершение",shape=box];
+n0->n1[label=""];
+n1->n2[label=""];
+n2->n3[label=""];
+n3->n4[label=" да"];
+n3->n5[label=" нет"];
+n4->n6[label=""];
+n5->n6[label=""];
+}

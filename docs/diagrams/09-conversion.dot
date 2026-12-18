@@ -1,0 +1,20 @@
+﻿digraph G {
+graph[fontname="Arial",label="Одновременные превращения",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+n0[label="ConversionService.Apply",shape=oval];
+n1[label="Скопировать поле",shape=box];
+n2[label="Осталась фигура в снимке?",shape=diamond];
+n3[label="Взять следующую фигуру",shape=box];
+n4[label="Врагов больше n?",shape=diamond];
+n5[label="Заменить фигуру в живом поле с тем же Id",shape=box];
+n6[label="Записать изменения и вернуть список",shape=box];
+n0->n1[label=""];
+n1->n2[label=""];
+n2->n3[label=" да"];
+n3->n4[label=""];
+n4->n5[label=" да"];
+n5->n2[label=""];
+n4->n2[label=" нет"];
+n2->n6[label=" нет"];
+}

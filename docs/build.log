@@ -1,0 +1,13 @@
+Microsoft (R) Build Engine версии 4.8.10001.0
+[Microsoft .NET Framework версии 4.0.30319.42000]
+  FlowersVsMushrooms.Core -> Core\bin\Release\FlowersVsMushrooms.Core.dll
+  FlowersVsMushrooms.AI -> AI\bin\Release\FlowersVsMushrooms.AI.dll
+  FlowersVsMushrooms.Persistence -> Persistence\bin\Release\FlowersVsMushrooms.Persistence.dll
+  FlowersVsMushrooms.WinForms -> WinForms\bin\Release\FlowersVsMushrooms.exe
+  FlowersVsMushrooms.Tests -> Tests\bin\Release\FlowersVsMushrooms.Tests.exe
+Построение успешно завершено.
+    Предупреждений: 0
+    Ошибок: 0
+Затраченное время: 00:00:03.45
+OK 38
+

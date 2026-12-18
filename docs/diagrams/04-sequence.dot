@@ -1,0 +1,13 @@
+﻿digraph G {
+graph[fontname="Arial",label="Последовательность хода",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+splines=line;node[shape=point,width=.04];{rank=same;p00[group=g0,shape=box,width=1,label="MainForm"];p01[group=g1,shape=box,width=1,label="GameEngine"];p02[group=g2,shape=box,width=1,label="ConversionService"];p03[group=g3,shape=box,width=1,label="FlagCaptureService"];}
+{rank=same;p10[group=g0];p11[group=g1];p12[group=g2];p13[group=g3];}
+{rank=same;p20[group=g0];p21[group=g1];p22[group=g2];p23[group=g3];}
+{rank=same;p30[group=g0];p31[group=g1];p32[group=g2];p33[group=g3];}
+{rank=same;p40[group=g0];p41[group=g1];p42[group=g2];p43[group=g3];}
+{rank=same;p50[group=g0];p51[group=g1];p52[group=g2];p53[group=g3];}
+{rank=same;p60[group=g0];p61[group=g1];p62[group=g2];p63[group=g3];}
+p00->p10[style=dashed,arrowhead=none,weight=80];p01->p11[style=dashed,arrowhead=none,weight=80];p02->p12[style=dashed,arrowhead=none,weight=80];p03->p13[style=dashed,arrowhead=none,weight=80];p10->p20[style=dashed,arrowhead=none,weight=80];p11->p21[style=dashed,arrowhead=none,weight=80];p12->p22[style=dashed,arrowhead=none,weight=80];p13->p23[style=dashed,arrowhead=none,weight=80];p20->p30[style=dashed,arrowhead=none,weight=80];p21->p31[style=dashed,arrowhead=none,weight=80];p22->p32[style=dashed,arrowhead=none,weight=80];p23->p33[style=dashed,arrowhead=none,weight=80];p30->p40[style=dashed,arrowhead=none,weight=80];p31->p41[style=dashed,arrowhead=none,weight=80];p32->p42[style=dashed,arrowhead=none,weight=80];p33->p43[style=dashed,arrowhead=none,weight=80];p40->p50[style=dashed,arrowhead=none,weight=80];p41->p51[style=dashed,arrowhead=none,weight=80];p42->p52[style=dashed,arrowhead=none,weight=80];p43->p53[style=dashed,arrowhead=none,weight=80];p50->p60[style=dashed,arrowhead=none,weight=80];p51->p61[style=dashed,arrowhead=none,weight=80];p52->p62[style=dashed,arrowhead=none,weight=80];p53->p63[style=dashed,arrowhead=none,weight=80];p10->p11[label="Play",constraint=false];p21->p22[label="Apply",constraint=false];p32->p31[label="Список Id",constraint=false];p41->p43[label="Check",constraint=false];p53->p51[label="Итог",constraint=false];p61->p60[label="Moved",constraint=false];
+}

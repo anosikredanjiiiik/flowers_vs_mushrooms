@@ -1,0 +1,6 @@
+﻿digraph G {
+graph[fontname="Arial",label="Варианты использования",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+rankdir=LR; player[shape=plaintext,label="«actor»\nИгрок"]; ai[shape=plaintext,label="«actor»\nКомпьютер"];node[shape=ellipse];subgraph cluster_game{label="Цветы против грибов";"Выбрать команду";"Расставить бойцов";"Сделать ход";"Поставить на паузу";"Сохранить партию";"Загрузить партию";"Настроить фильтр";"Экспортировать историю";} edge[dir=none];player->{"Выбрать команду" "Расставить бойцов" "Сделать ход" "Поставить на паузу" "Сохранить партию" "Загрузить партию" "Настроить фильтр" "Экспортировать историю"};ai->"Сделать ход"
+}

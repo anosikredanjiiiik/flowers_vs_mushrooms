@@ -1,0 +1,428 @@
+<?xml version="1.0"?>
+<GameState xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>1</Version>
+  <Rules>
+    <Size>12</Size>
+    <Count>11</Count>
+    <N>1</N>
+    <M>2</M>
+    <Level>1</Level>
+    <Mode>0</Mode>
+    <Human>Flowers</Human>
+  </Rules>
+  <Initial>
+    <Units>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>3</X>
+          <Y>6</Y>
+        </At>
+        <Id>0</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>3</X>
+          <Y>4</Y>
+        </At>
+        <Id>1</Id>
+        <Style>1</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>3</X>
+          <Y>8</Y>
+        </At>
+        <Id>2</Id>
+        <Style>2</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>2</X>
+          <Y>6</Y>
+        </At>
+        <Id>3</Id>
+        <Style>3</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>3</X>
+          <Y>2</Y>
+        </At>
+        <Id>4</Id>
+        <Style>4</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>3</X>
+          <Y>10</Y>
+        </At>
+        <Id>5</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>2</X>
+          <Y>4</Y>
+        </At>
+        <Id>6</Id>
+        <Style>1</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>2</X>
+          <Y>8</Y>
+        </At>
+        <Id>7</Id>
+        <Style>2</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>3</X>
+          <Y>0</Y>
+        </At>
+        <Id>8</Id>
+        <Style>3</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>2</X>
+          <Y>2</Y>
+        </At>
+        <Id>9</Id>
+        <Style>4</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>2</X>
+          <Y>10</Y>
+        </At>
+        <Id>10</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>8</X>
+          <Y>6</Y>
+        </At>
+        <Id>11</Id>
+        <Style>1</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>8</X>
+          <Y>4</Y>
+        </At>
+        <Id>12</Id>
+        <Style>2</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>8</X>
+          <Y>8</Y>
+        </At>
+        <Id>13</Id>
+        <Style>3</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>9</X>
+          <Y>6</Y>
+        </At>
+        <Id>14</Id>
+        <Style>4</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>8</X>
+          <Y>2</Y>
+        </At>
+        <Id>15</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>8</X>
+          <Y>10</Y>
+        </At>
+        <Id>16</Id>
+        <Style>1</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>9</X>
+          <Y>4</Y>
+        </At>
+        <Id>17</Id>
+        <Style>2</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>9</X>
+          <Y>8</Y>
+        </At>
+        <Id>18</Id>
+        <Style>3</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>8</X>
+          <Y>0</Y>
+        </At>
+        <Id>19</Id>
+        <Style>4</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>9</X>
+          <Y>2</Y>
+        </At>
+        <Id>20</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>9</X>
+          <Y>10</Y>
+        </At>
+        <Id>21</Id>
+        <Style>1</Style>
+      </Unit>
+    </Units>
+    <Flags>
+      <Flag>
+        <At>
+          <X>1</X>
+          <Y>6</Y>
+        </At>
+        <Owner>Flowers</Owner>
+      </Flag>
+      <Flag>
+        <At>
+          <X>10</X>
+          <Y>6</Y>
+        </At>
+        <Owner>Mushrooms</Owner>
+      </Flag>
+    </Flags>
+    <Size>12</Size>
+  </Initial>
+  <Field>
+    <Units>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>9</X>
+          <Y>4</Y>
+        </At>
+        <Id>0</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>9</X>
+          <Y>6</Y>
+        </At>
+        <Id>1</Id>
+        <Style>1</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>9</X>
+          <Y>7</Y>
+        </At>
+        <Id>2</Id>
+        <Style>2</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>2</X>
+          <Y>6</Y>
+        </At>
+        <Id>3</Id>
+        <Style>3</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>2</X>
+          <Y>7</Y>
+        </At>
+        <Id>4</Id>
+        <Style>4</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>3</X>
+          <Y>5</Y>
+        </At>
+        <Id>5</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>2</X>
+          <Y>5</Y>
+        </At>
+        <Id>6</Id>
+        <Style>1</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>0</X>
+          <Y>0</Y>
+        </At>
+        <Id>7</Id>
+        <Style>2</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>1</X>
+          <Y>0</Y>
+        </At>
+        <Id>8</Id>
+        <Style>3</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>2</X>
+          <Y>0</Y>
+        </At>
+        <Id>9</Id>
+        <Style>4</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>3</X>
+          <Y>0</Y>
+        </At>
+        <Id>10</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>4</X>
+          <Y>0</Y>
+        </At>
+        <Id>11</Id>
+        <Style>1</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>5</X>
+          <Y>0</Y>
+        </At>
+        <Id>12</Id>
+        <Style>2</Style>
+      </Unit>
+      <Unit xsi:type="FlowerUnit">
+        <At>
+          <X>6</X>
+          <Y>0</Y>
+        </At>
+        <Id>13</Id>
+        <Style>3</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>0</X>
+          <Y>11</Y>
+        </At>
+        <Id>14</Id>
+        <Style>4</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>1</X>
+          <Y>11</Y>
+        </At>
+        <Id>15</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>2</X>
+          <Y>11</Y>
+        </At>
+        <Id>16</Id>
+        <Style>1</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>3</X>
+          <Y>11</Y>
+        </At>
+        <Id>17</Id>
+        <Style>2</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>4</X>
+          <Y>11</Y>
+        </At>
+        <Id>18</Id>
+        <Style>3</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>5</X>
+          <Y>11</Y>
+        </At>
+        <Id>19</Id>
+        <Style>4</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>6</X>
+          <Y>11</Y>
+        </At>
+        <Id>20</Id>
+        <Style>0</Style>
+      </Unit>
+      <Unit xsi:type="MushroomUnit">
+        <At>
+          <X>7</X>
+          <Y>11</Y>
+        </At>
+        <Id>21</Id>
+        <Style>1</Style>
+      </Unit>
+    </Units>
+    <Flags>
+      <Flag>
+        <At>
+          <X>1</X>
+          <Y>6</Y>
+        </At>
+        <Owner>Flowers</Owner>
+      </Flag>
+      <Flag>
+        <At>
+          <X>10</X>
+          <Y>6</Y>
+        </At>
+        <Owner>Mushrooms</Owner>
+      </Flag>
+    </Flags>
+    <Size>12</Size>
+  </Field>
+  <Turn>Flowers</Turn>
+  <Outcome>Playing</Outcome>
+  <Turns>0</Turns>
+  <Converted>0</Converted>
+  <Captured>0</Captured>
+  <Seconds>0</Seconds>
+  <Last>
+    <Id>0</Id>
+    <From>
+      <X>0</X>
+      <Y>0</Y>
+    </From>
+    <To>
+      <X>0</X>
+      <Y>0</Y>
+    </To>
+  </Last>
+  <Reason />
+  <Log>
+    <string>J5 → J6</string>
+  </Log>
+</GameState>

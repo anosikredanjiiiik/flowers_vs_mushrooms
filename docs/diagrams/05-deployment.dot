@@ -1,0 +1,6 @@
+﻿digraph G {
+graph[fontname="Arial",label="Размещение приложения",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+subgraph cluster_pc{label="Рабочая станция Windows 10 / 11";node[shape=box3d];subgraph cluster_runtime{label=".NET Framework 4.8";"FlowersVsMushrooms.exe"->{"Core.dll" "Persistence.dll" "AI.dll"};};"FlowersVsMushrooms.exe"->"Assets и Examples"[label=" чтение"]; "Persistence.dll"->"%AppData% / FlowersVsMushrooms"[label=" XML, CSV"];}
+}

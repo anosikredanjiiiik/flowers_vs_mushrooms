@@ -1,0 +1,6 @@
+﻿digraph G {
+graph[fontname="Arial",label="Компоненты решения",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+node[shape=component];WinForms->{Core AI Persistence};Tests->{Core AI Persistence};{AI Persistence}->Core;WinForms->Assets;Persistence->XML;WinForms->"WinForms и GDI+"
+}

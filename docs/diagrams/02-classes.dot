@@ -1,0 +1,6 @@
+﻿digraph G {
+graph[fontname="Arial",label="Основные классы и связи",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+edge[arrowhead=empty];FlowerUnit->Unit;MushroomUnit->Unit;Unit->GameObject;Flag->GameObject;HardAI->MediumAI;{EasyAI MediumAI}->IComputerPlayer[style=dashed];MainForm->Form;edge[arrowhead=none,dir=both,arrowtail=diamond];GameState->{Board GameRules};Board->Flag[headlabel="2"];Board->Unit[headlabel="*"];edge[dir=forward,arrowhead=vee];MainForm->{GameEngine Storage SpriteRenderer BoardRenderer AudioManager IComputerPlayer};GameEngine->{GameState ConversionService FlagCaptureService};Storage->GameState[style=dashed];IComputerPlayer[label="«interface»\nIComputerPlayer\n+ Choose()"];GameEngine[label="GameEngine\n+ Play()   + Restart()\n+ Pause()   + CheckPass()"]
+}

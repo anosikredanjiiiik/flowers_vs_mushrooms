@@ -1,0 +1,24 @@
+﻿digraph G {
+graph[fontname="Arial",label="Проверка перемещения",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+n0[label="GameEngine.Play",shape=oval];
+n1[label="Партия активна и ревизия актуальна?",shape=diamond];
+n2[label="Ход входит в Board.Moves?",shape=diamond];
+n3[label="Отклонить",shape=box];
+n4[label="Переместить и записать ход",shape=box];
+n5[label="Превращения и захват",shape=box];
+n6[label="Игра продолжается?",shape=diamond];
+n7[label="Сменить очередь и проверить пропуск",shape=box];
+n8[label="Вызвать Moved",shape=box];
+n0->n1[label=""];
+n1->n2[label=" да"];
+n1->n3[label=" нет"];
+n2->n3[label=" нет"];
+n2->n4[label=" да"];
+n4->n5[label=""];
+n5->n6[label=""];
+n6->n7[label=" да"];
+n6->n8[label=" нет"];
+n7->n8[label=""];
+}

@@ -1,0 +1,20 @@
+﻿digraph G {
+graph[fontname="Arial",label="Чтение партии",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+n0[label="Storage.Read",shape=oval];
+n1[label="Файл есть и размер допустим?",shape=diamond];
+n2[label="Десериализация XML",shape=box];
+n3[label="Состояние корректно?",shape=diamond];
+n4[label="Attach и CheckPass",shape=box];
+n5[label="Сообщить об ошибке",shape=box];
+n6[label="Открыть игру или итог",shape=box];
+n0->n1[label=""];
+n1->n2[label=" да"];
+n1->n5[label=" нет"];
+n2->n3[label=""];
+n3->n4[label=" да"];
+n3->n5[label=" нет"];
+n4->n6[label=""];
+n2->n5[label=" ошибка"];
+}

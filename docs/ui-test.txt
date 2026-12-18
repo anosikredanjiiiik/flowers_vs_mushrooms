@@ -1,0 +1,1 @@
+OK: menu, mushrooms, setup, clear, fill, layout XML, cancel AI, pause, resume, AI response, slot, restart, load, filter name, apply, delete.

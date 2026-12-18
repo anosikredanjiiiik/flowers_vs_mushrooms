@@ -1,0 +1,12 @@
+.vs/
+.vscode/
+.idea/
+.packages/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.pdb
+*.zip
+*.tmp
+capture-error.log

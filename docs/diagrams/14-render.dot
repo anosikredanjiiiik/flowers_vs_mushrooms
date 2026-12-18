@@ -1,0 +1,22 @@
+﻿digraph G {
+graph[fontname="Arial",label="Формирование кадра",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+n0[label="OnPaint",shape=oval];
+n1[label="Масштаб и смещение",shape=box];
+n2[label="Фон из кэша и частицы",shape=box];
+n3[label="Поле видно?",shape=diamond];
+n4[label="Трава, метки, спрайты и панели",shape=box];
+n5[label="Открыто меню?",shape=diamond];
+n6[label="Screens и кнопки",shape=box];
+n7[label="Показ двойного буфера",shape=box];
+n0->n1[label=""];
+n1->n2[label=""];
+n2->n3[label=""];
+n3->n4[label=" да"];
+n3->n5[label=" нет"];
+n4->n5[label=""];
+n5->n6[label=" да"];
+n5->n7[label=" нет"];
+n6->n7[label=""];
+}

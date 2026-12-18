@@ -1,0 +1,6 @@
+﻿digraph G {
+graph[fontname="Arial",label="Состояния партии",labelloc=t,fontsize=18,pad=.25,ranksep=.46];
+node[fontname="Arial",fontsize=12,shape=box,style=filled,fillcolor="#f5f9fb",color="#203747",margin=.13];
+edge[fontname="Arial",fontsize=11,color="#203747",arrowsize=.75];
+"Меню"->"Выбор стороны"->"Правила партии"->"Расстановка"->"Игра";"Игра"->"Пауза"[label=" Esc"];"Пауза"->"Игра"[label=" продолжить или заново"];"Игра"->"Итог"[label=" захват или нет ходов"];"Итог"->"Меню";"Меню"->"Игра"[label=" загрузка"];"Пауза"->"Меню"
+}
